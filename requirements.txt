@@ -1,0 +1,7 @@
+streamlit>=1.30.0
+sympy>=1.12
+numpy>=1.26.0
+plotly>=5.18.0
+scipy>=1.11.0
+pywebview>=4.4.1
+pyinstaller>=6.3.0
